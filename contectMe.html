@@ -1,0 +1,71 @@
+<!doctype html>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Contact form for Hidayaddin Pashayev">
+<meta name="author" content="Hidayaddin Pashayev">
+<title>Contact Me - Hidayaddin Pashayev</title>
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+</head>
+<body>
+<header>
+<h1>Contact Me</h1>
+<nav>
+<a href="index.html">Home</a> |
+<a href="education.html">Education</a> |
+<a href="schedule.html">Weekly Schedule</a> |
+<a href="contact.html">Contact Me</a>
+</nav>
+</header>
+
+
+<main>
+<section>
+<h2>Contact Form</h2>
+<form action="mailto:your.email@example.com" method="post" enctype="text/plain">
+<label for="name">Name:</label><br>
+<input type="text" id="name" name="Name" required><br><br>
+
+
+<label for="email">Email:</label><br>
+<input type="email" id="email" name="Email" required><br><br>
+
+
+<label>Gender:</label><br>
+<input type="radio" id="male" name="Gender" value="Male">
+<label for="male">Male</label>
+<input type="radio" id="female" name="Gender" value="Female">
+<label for="female">Female</label><br><br>
+
+
+<label for="interest">I am interested in:</label><br>
+<input type="checkbox" id="web" name="Interest" value="WebDev">
+<label for="web">Web Development</label>
+<input type="checkbox" id="ai" name="Interest" value="AI">
+<label for="ai">AI</label><br><br>
+
+
+<label for="country">Country:</label><br>
+<select id="country" name="Country">
+<option value="Azerbaijan">Azerbaijan</option>
+<option value="Turkey">Turkey</option>
+<option value="Other">Other</option>
+</select><br><br>
+
+
+<label for="message">Message:</label><br>
+<textarea id="message" name="Message" rows="6" cols="40"></textarea><br><br>
+
+
+<input type="submit" value="Send">
+</form>
+
+
+<p>If the form does not send to email, it may open your mail app instead. For full functionality you need a server.</p>
+</section>
+</main>
+
+
+<footer>
+<p><a href="index.html">Return to Home</a></p>
+</footer>
+</body>
+</html>
